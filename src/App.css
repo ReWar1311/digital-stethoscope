@@ -1,0 +1,109 @@
+.app-shell {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px;
+  color: #1f2933;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 12px 14px;
+  border: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.hero {
+  margin-bottom: 12px;
+}
+
+.hero h1 {
+  margin: 4px 0;
+  font-size: 26px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  margin: 0;
+}
+
+.visual-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.viz-canvas {
+  background: #f5f7fa;
+  border-radius: 6px;
+  border: 1px solid #d8dadd;
+}
+
+.viz-overview {
+  margin-top: 6px;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 8px;
+}
+
+.metric {
+  background: #f8fafc;
+  border-radius: 6px;
+  padding: 8px 10px;
+  border: 1px solid #e5e7eb;
+}
+
+.metric__value {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.metric__value small {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.viz-scroll {
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.viz-scroll canvas {
+  display: block;
+}
+
+.scroll-controls {
+  margin-top: 6px;
+}
+
+.explain ol {
+  padding-left: 16px;
+  color: #374151;
+}
+
+.explain li {
+  margin-bottom: 6px;
+}
+
+.error {
+  color: #b91c1c;
+  position: fixed;
+  bottom: 16px;
+  background: #ffb7b7;
+  border: 1px solid #ff0000;
+  padding: 10px 14px;
+  margin: 6px 0 0 0;
+  font-weight: 700;
+}

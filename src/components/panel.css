@@ -1,0 +1,84 @@
+
+.panel {
+  background: transparent;
+  color: #1f2933;
+  border: none;
+  padding: 0;
+  box-shadow: none;
+}
+
+.panel__header {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-size: 11px;
+  color: #6b7280;
+  margin: 0 0 2px 0;
+}
+
+.subdued {
+  color: #4b5563;
+  margin: 6px 0 0 0;
+}
+
+.control-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+button.primary {
+  background: #0b62a9;
+  color: #ffffff;
+  border: 1px solid #0b62a9;
+  font-weight: 600;
+}
+
+.file-drop {
+  border: 1px dashed #d1d5db;
+  border-radius: 8px;
+  padding: 10px 12px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  cursor: pointer;
+}
+
+.file-drop input[type='file'] {
+  display: none;
+}
+
+.pill {
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-weight: 600;
+  font-size: 12px;
+  border: 1px solid #d1d5db;
+}
+
+.pill--idle {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.pill--recording {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.pill--processing {
+  background: #e0f2fe;
+  color: #075985;
+}
+
+.fine-print {
+  font-size: 12px;
+}
